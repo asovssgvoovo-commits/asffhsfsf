@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическая работа №5 — CSS-машина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="intro">
+    <p class="label">Практическая работа №5</p>
+    <h1>Поездка за город</h1>
+    <p class="subtitle">Машинка нарисована средствами CSS и едет до отметки 50 px от правого края.</p>
+  </header>
+
+  <main class="scene" aria-label="Дорога на фоне пейзажа">
+    <div class="landscape" aria-hidden="true"></div>
+    <div class="road" aria-hidden="true"></div>
+
+    <div class="car" role="img" aria-label="Красный автомобиль">
+      <div class="cabin"></div>
+    </div>
+
+    <div class="finish" aria-hidden="true"></div>
+  </main>
+
+  <footer>
+    <p>Ширина автомобиля: 200 px. Расстояние до края: 50 px.</p>
+    <a href="index.html">Повторить анимацию</a>
+  </footer>
+</body>
+</html>
